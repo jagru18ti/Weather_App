@@ -1,0 +1,143 @@
+*{
+  padding: 0;
+  margin: 0;
+}
+body{
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(#9e7ddc, #bc97d9);
+  font-family:"Poppins", sans-serif;;
+}
+
+.mainBox{
+  height: 500px;
+  width:350px;
+  border-radius: 10px ;
+  background:linear-gradient(180deg, #1a2344, #8a4dad);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: white;
+}
+
+.weather{
+  font-size:50px;
+  font-weight:500;
+  color:#DDB130;
+  line-height: 20px;
+
+}
+.start{
+  height: 40px;
+  width: 150px;
+  border-radius: 20px;
+  background-color: #DDB130;
+  color: black;
+  border:none;
+  outline: none;
+}
+.start:hover,.homebtn:hover{
+  background: #f4c842;
+  transform:scale(1.02);
+  transition:all 0.1s ease-in-out;
+}
+
+
+.SearchBox{
+  height: 40px;
+  width: 280px;
+  display: flex;
+  background-color: white;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px;
+   
+}
+.SearchBox input{
+  width: 230px;
+  height: 40px;
+  outline: none;
+  border-radius:8px;
+  border:none;
+  padding-left:5px;
+}
+.img img{
+  width:20px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.iconBox{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction:column;
+   
+}
+
+.iconBox img{
+ width: 180px; 
+}
+
+.tempBox{
+  height:100px;
+  width:280px;
+  text-align:center;
+}
+
+#temp{
+  font-family:Arial,Helvetica,sans-serif;
+font-size:50px;
+font-weight:500;
+}
+#city{
+  font-size:30px;
+  font-weight:300;
+  color:#DDB130;
+}
+
+
+.extraDetails{
+  height:100px;
+  width:280px;
+  display:flex;
+  justify-content:space-between;
+  align-items: center;
+}
+.wind,.humidity{
+  display:flex;
+  align-items: center;
+   
+}
+
+#windIcon, #humidityIcon{
+  width:50px;
+  margin-right:5px;
+}
+
+#windSpeed, #humidityPercent{
+   font-weight:bold;
+}
+.homebtn{
+  height: 40px;
+  width: 150px;
+  border-radius: 20px;
+  background-color: #DDB130;
+  color: black;
+  border:none;
+  outline: none;
+}
+
+#Info{
+  font-size:11px;
+  margin-bottom:5px;
+}
+
+
+.inactive{
+  display:none;
+}
